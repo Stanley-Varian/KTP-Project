@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(background.jpg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card-ktp {
+  width: 840px;
+  height: 520px;
+  background-image: url(images1.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 14px;
+  padding: 20px 25px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.ktp-header {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+.ktp-header .prov {
+  font-size: 26px;
+}
+.ktp-header .kab {
+  font-size: 20px;
+}
+
+.ktp-body {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.nik {
+  font-family: "Courier New", monospace;
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nik .label {
+  width: 190px;
+}
+.nik .colon {
+  width: 18px;
+  text-align: center;
+}
+
+.ktp-data {
+  font-size: 17px;
+}
+.row {
+  display: flex;
+  margin: 3px 0;
+}
+.label {
+  width: 200px;
+  font-weight: bold;
+}
+.colon {
+  width: 18px;
+  text-align: center;
+}
+.value {
+  flex: 1;
+}
+.indent {
+  padding-left: 30px;
+}
+
+.foto-ktp {
+  width: 240px;
+  height: 300px;
+  background-image: url(foto.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 2px solid #000;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.signature {
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.footer-note {
+  position: absolute;
+  bottom: 8px;
+  right: 15px;
+  font-size: 11px;
+  color: #333;
+  font-style: italic;
+}
